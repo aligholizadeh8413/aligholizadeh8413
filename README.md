@@ -33,7 +33,7 @@ I'm building web applications and exploring SaaS ideas that solve real-world pro
 
 <img src="assets/featured/torob-trip.webp" alt="Torob Trip travel platform" width="100%" />
 
-### ✈️ [Torob Trip — Travel Comparison Platform](https://aiodesk.ir)
+### ✈️ [Torob Trip — Travel Comparison Platform](https://github.com/aligholizadeh8413/Torob.Trip)
 
 `Django` `PostgreSQL` `REST API`
 
